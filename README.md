@@ -1,1 +1,1 @@
-I learn by building: curiosity in, working prototype out.
+I learn by building. Curiosity IN, working prototype OUT.
